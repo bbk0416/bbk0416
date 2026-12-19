@@ -51,8 +51,9 @@ KEV·EPSS·CPE를 활용한 취약점 우선순위 검토 프로젝트입니다.
 - **AuditSeal-CT** — ESP32-S3 기반 USB 감사 동글 시제품(실기기 전체 흐름 검증 미완료)
 - **ORACLE-ZERO** — 합성 환경에서 패치 전후 공격경로를 비교하는 시뮬레이터
 
-## 포트폴리오
+## 링크
 
-[BBK Security Portfolio](https://bbk0416.github.io/bbk-security-portfolio/)
+- [BBK Security Portfolio](https://bbk0416.github.io/bbk-security-portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/bbk0416/)
 
 군 내부자료, 개인정보, 취약점 신고 원문은 공개하지 않습니다. 시험환경 결과와 실제 업무에 적용한 기능은 구분해 적었습니다.
